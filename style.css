@@ -74,6 +74,7 @@
     display: grid;
     grid-template-columns: repeat(2,1fr);
     gap: 25px;
+    justify-content: center;
 }
 
 .speakers{
@@ -87,18 +88,102 @@
     padding: 20px;
     /* justify-content: space-around;
     align-items: center; */
+    cursor: pointer;
 }
 .card small{
     color: #2563EB;
-    font-weight:500;
+    font-weight:600;
+    font-size: 12px;
 }
 .card h3{
     color: #0D1B2A ;
     font-weight: bold;
     font-size: 14px;
+    padding: 10px 0;
 
 }
 .card p{
     color: #575757;
+    font-size: 14px;
+
+}
+
+/* Subscription Cards */
+
+.subscription{
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: 80px;
+}
+
+.subscription h2{
+    font-size: 48px;
+    font-weight: bold;
+    color: #0D1B2A;
+    text-align: center;
+    /* margin-top: 36px; */
+}
+.subscription p{
+    font-size: 16px;
+    text-align: center;
+    color: #575757;
+    /* margin: 48px ; */
+}
+.sub-p{
+    margin: 38px;
+}
+
+.subscription-cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 24px; 
+    cursor: pointer;
+}
+
+.s-card{
+    border: 1px solid #575757;
+    border-radius: 12px;
+    padding: 32px;
+}
+.s-card h3{
+    font-size: 44px;
+    font-weight: bold;
+    color: #0D1B2A;
+}
+.s-card li{
+    margin-bottom: 12px;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.s-card button{
+    padding: 11px;
+    border: 1px solid #1D4ED8;
+    border-radius: 8px;
+    color: #2563EB;
+    cursor: pointer;
+    width: 100%;
+    /* background-color: white; */
+}
+
+.pro-card{
+   background-color: #0D1B2A; 
+   color: #FFFFFF;
+}
+
+.pro-card button{
+    background: #2563EB;
+    color: #FFFFFF;
+}
+.pro-card .pro-text{
+    text-align: start;
+    color: #FFFFFF;
+}
+.pro-card h3{
+    color: #FFFFFF;
+}
+
+.team-btn{
+    color: #0D1B2A;
 
 }
