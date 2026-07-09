@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* navbar related styles */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: 0 auto;
+    align-items: center;
+    padding: 30px;
+}
+.nav-list{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    cursor: pointer;
+}
+.reg-btn{
+    border-radius: 10px;
+    background-color: #1D4ED8;
+    color: white;
+    cursor: pointer;
+    padding: 15px 20px;
+    border: none;
+    font-weight: bold;
+    
+
+}
+.navbar li{
+    color: #575757;
+}
+
+/* Banner related styles */
+
+.banner{
+    background-image: url("./assets/banner.jpg");
+    color: white;
+    /* max-width: 1400px; */
+    height: 750px;
+    margin: 0 auto;
+    background-size: cover;
+    display: flex;
+    /* background-position: center; */
+    /* background: no-repeat; */
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.banner h1{
+    font-size: 70px;
+    margin-bottom: 25px;
+    margin-top: 25px;
+}
+.banner p{
+    font-size: 30px;
+    margin-bottom: 95px;
+}
