@@ -61,3 +61,44 @@
     font-size: 30px;
     margin-bottom: 95px;
 }
+
+
+/* Speakers */
+.speakers h2{
+    font-size: 45px;
+    text-align: center;
+    margin-top: 35px;
+    margin-bottom: 50px;
+}
+.speaker-cols{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 25px;
+}
+
+.speakers{
+    max-width: 1350px;
+    margin: 0 auto;
+}
+
+.card{
+    border-radius: 12px;
+    border: 1px solid lightgray;
+    padding: 20px;
+    /* justify-content: space-around;
+    align-items: center; */
+}
+.card small{
+    color: #2563EB;
+    font-weight:500;
+}
+.card h3{
+    color: #0D1B2A ;
+    font-weight: bold;
+    font-size: 14px;
+
+}
+.card p{
+    color: #575757;
+
+}
