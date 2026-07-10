@@ -165,6 +165,10 @@
     width: 100%;
     /* background-color: white; */
 }
+.s-card .team-btn{
+    color: #0D1B2A;
+    border: 1px solid #0D1B2A;
+}
 
 .pro-card{
    background-color: #0D1B2A; 
@@ -249,9 +253,35 @@
     font-size: 16px;
     text-align: center;
 }
-
-.footer-right{
+.footer-left{
+    color: #575757;
     display: flex;
-    justify-content: space-between;
-    gap: 18px;
+    flex: 1;
+    /* justify-content: flex-start; */
+}
+.footer-middle{
+    display: flex;
+    justify-content: center;
+    color: #575757;
+    /* justify-content: center; */
+    gap: 12px;
+    flex: 1;
+    padding-top: 5px ;
+}
+
+
+.footer-icon{
+    font-size: 20px;
+    color: #575757;
+    gap: 25px;
+    cursor: pointer;
+    /* margin-left: 16px ; */
+    display: flex;
+    justify-content: flex-end;
+    flex: 1;
+}
+
+.footer hr{
+    border: 1px solid #575757;
+    margin: 16px 0;
 }
