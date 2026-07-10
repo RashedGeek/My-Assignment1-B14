@@ -224,9 +224,34 @@
     margin: 0 auto;
     text-align: center;
     justify-content: center;
+    cursor: pointer;
 
 }
 .faq-card p{
     color: #575757;
     margin: 8px 0;
+}
+
+/* footer related styles */
+
+.footer{
+    background-color: #0D1B2A;
+    padding: 25px 50px;
+    /* height: 150px; */
+}
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer p{
+    color: #575757;
+    font-size: 16px;
+    text-align: center;
+}
+
+.footer-right{
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
 }
